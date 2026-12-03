@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { parseArgs } from "node:util";
+import gendiff from "../src/index.js"
 
 const options = {
     help: {
@@ -32,4 +33,10 @@ if (values.help) {
     -V, --version        output the version number
     -f, --format <type>  output format
     -h, --help           display help for command`);
+}
+
+const [ filepath1, filepath2 ] = positionals;
+
+if (filepath1 && filepath2) {
+    console.log(gendiff(filepath1, filepath2));
 }
