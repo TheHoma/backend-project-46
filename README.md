@@ -1,6 +1,6 @@
 # Вычислитель отличий (JS)
 
-[![hexlet-check](https://github.com/TheHoma/backend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/TheHoma/backend-project-46/actions)
+[![hexlet-check](https://github.com/TheHoma/backend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/TheHoma/backend-project-46/actions) [![CI](https://github.com/TheHoma/backend-project-46/actions/workflows/main.yml/badge.svg)](https://github.com/TheHoma/backend-project-46/actions)
 
 Узнаете, как создавать cli приложения, парсить и форматировать данные в json, yaml. Научитесь проектировать архитектуру приложений. А также писать unit-тесты.
 
