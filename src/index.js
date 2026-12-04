@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import _ from "lodash";
-import parse from "./parse.js";
+import parse from "./parsers.js";
 
 const getFullPath = (filepath) => path.resolve(process.cwd(), filepath);
 const getExtension = (filepath) => path.extname(filepath).slice(1);
