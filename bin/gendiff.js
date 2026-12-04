@@ -1,31 +1,31 @@
 #!/usr/bin/env node
 
 import { parseArgs } from "node:util";
-import gendiff from "../src/index.js"
+import gendiff from "../src/index.js";
 
 const options = {
-    help: {
-        type: 'boolean', 
-        short: 'h'
-    },
-    version: {
-        type: 'boolean', 
-        short: 'V'
-    },
-    format: {
-        type: 'string',
-        short: 'f'
-    }
-}
+  help: {
+    type: "boolean",
+    short: "h",
+  },
+  version: {
+    type: "boolean",
+    short: "V",
+  },
+  format: {
+    type: "string",
+    short: "f",
+  },
+};
 
 const { values, positionals } = parseArgs({ options, allowPositionals: true });
 
 if (values.version) {
-    console.log("1.0.0");
+  console.log("1.0.0");
 }
 
 if (values.help) {
-    console.log(`Usage: gendiff [options] <filepath1> <filepath2>
+  console.log(`Usage: gendiff [options] <filepath1> <filepath2>
 
   Compares two configuration files and shows a difference.
 
@@ -35,8 +35,8 @@ if (values.help) {
     -h, --help           display help for command`);
 }
 
-const [ filepath1, filepath2 ] = positionals;
+const [filepath1, filepath2] = positionals;
 
 if (filepath1 && filepath2) {
-    console.log(gendiff(filepath1, filepath2));
+  console.log(gendiff(filepath1, filepath2));
 }
