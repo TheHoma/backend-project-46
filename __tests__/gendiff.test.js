@@ -14,3 +14,12 @@ test("difference between json files", () => {
 
   expect(genDiff(filepath1, filepath2)).toEqual(expected);
 });
+
+test("difference between yaml files", () => {
+  const filepath1 = getFixturePath("file1.yml");
+  const filepath2 = getFixturePath("file2.yml");
+
+  const expected = readFixture("expected_flat.txt");
+
+  expect(genDiff(filepath1, filepath2)).toEqual(expected);
+});
