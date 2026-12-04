@@ -22,8 +22,10 @@ cd backend-project-46
 
 ## Использование
 
-Ссылка на демонстрацию - [asciinema](https://asciinema.org/a/413x5WODxa7aNmX8)
-
+| 📄 Формат | 🎬 Демонстрация |
+|:---|:---:|
+| Сравнение JSON | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/XGfzaZsyXnIe9Hvf) |
+| Сравнение YAML | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/li9HYWhvW6W5HvSM) |
 
 
 
