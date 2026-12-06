@@ -26,7 +26,8 @@ cd backend-project-46
 |:---|:---:|
 | Сравнение JSON | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/XGfzaZsyXnIe9Hvf) |
 | Сравнение YAML | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/li9HYWhvW6W5HvSM) |
-
+| Сравнение вложенных структур (stylish) | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/d8k58wgvjIulcv4o) |
+| Сравнение вложенных структур (plain) | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/nUlGH764JWKKGwWM) |
 
 
 ---
