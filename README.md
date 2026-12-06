@@ -36,7 +36,7 @@ npm link
 
 ## Использование
 
-| 🔖 Формат | 🎬 Демонстрация |
+| 🔖 Формат | 👀 Демонстрация |
 |:---|:---:|
 | Сравнение JSON | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/XGfzaZsyXnIe9Hvf) |
 | Сравнение YAML | [![asciinema](https://img.shields.io/badge/asciinema-смотреть-blueviolet)](https://asciinema.org/a/li9HYWhvW6W5HvSM) |
