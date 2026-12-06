@@ -15,3 +15,11 @@ test.each(["json", "yml"])("stylish diff for nested %s files", (format) => {
   expect(genDiff(filepath1, filepath2)).toEqual(expected);
   expect(genDiff(filepath1, filepath2, "stylish")).toEqual(expected);
 });
+
+test.each(["json", "yml"])("plain diff for nested %s files", (format) => {
+  const filepath1 = getFixturePath(`nested1.${format}`);
+  const filepath2 = getFixturePath(`nested2.${format}`);
+
+  const expected = readFixture("expected_plain.txt");
+  expect(genDiff(filepath1, filepath2, "plain")).toEqual(expected);
+});
