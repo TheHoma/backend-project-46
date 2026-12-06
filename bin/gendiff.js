@@ -38,5 +38,5 @@ if (values.help) {
 const [filepath1, filepath2] = positionals;
 
 if (filepath1 && filepath2) {
-  console.log(gendiff(filepath1, filepath2));
+  console.log(gendiff(filepath1, filepath2, values.format));
 }
